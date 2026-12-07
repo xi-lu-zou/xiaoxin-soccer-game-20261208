@@ -1,0 +1,57 @@
+/* Sunset Strikers — page chrome around the canvas. The game itself draws
+   everything on the canvas; this only centres it and styles the caption. */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #1c1030;
+  color: #f4f1de;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.stage {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: crosshair;
+}
+
+.below {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 18px 20px 32px;
+}
+
+.below h1 {
+  margin: 0 0 8px;
+  font-size: 26px;
+  color: #ffe66d;
+}
+
+.below p {
+  margin: 0;
+  line-height: 1.6;
+  font-size: 15px;
+  color: rgba(244, 241, 222, 0.9);
+}
+
+.below strong { color: #7db4ff; }
+
+.below kbd {
+  display: inline-block;
+  padding: 1px 7px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.12);
+  font-family: inherit;
+  font-size: 13px;
+}
